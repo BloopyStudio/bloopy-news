@@ -1,4 +1,9 @@
 [
-  {"icone": "🎉", "titulo": "Obrigado!", "texto": "Oficialmente lançado. ", "data": "2026-12-06"},
-  {"icone": "👋", "titulo": "Bem-vindo ao Bloopy!", "texto": "Divirta-se!", "fixa": true}
+  {"icone": "", "titulo": "Obrigado!", "texto": "Oficialmente lançado. ", "data": "2026-12-06"},
+  {"icone": "👋", "titulo": "", "texto": "Divirta-se!", "fixa": true},
+  {"icone": "🎉", "titulo": "Nova skin!", "texto": "Confira no menu Skins.", "data": "2026-12-06"},
+  {"icone": "🏆", "titulo": "Torneio", "texto": "Até domingo!", "dias": 3},
+  {"icone": "👋", "titulo": "Bem-vindo ao Bloopy!", "texto": "Boa sorte!", "fixa": true},
+  {"icone": "💩","titulo": "Não perca tempo","texto": "Jogue enquantofaz o número 2!"}
+
 ]
