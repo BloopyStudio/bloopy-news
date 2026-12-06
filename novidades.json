@@ -1,14 +1,4 @@
 [
-  {
-    "id": 4,
-    "icone": "👋",
-    "titulo": "Espero que goste",
-    "texto": "Toque para trocar de linha e desvie dos obstáculos. Boa sorte!"
-  },
-  {
-    "id": 3,
-    "icone": "🎉",
-    "titulo": "Bem-vindo ao Bloopy!",
-    "texto": "Oficialmente lançado!"
-  }
+  {"icone": "🎉", "titulo": "Obrigado!", "texto": "Oficialmente lançado. ", "data": "2026-12-06"},
+  {"icone": "👋", "titulo": "Bem-vindo ao Bloopy!", "texto": "Divirta-se!", "fixa": true}
 ]
