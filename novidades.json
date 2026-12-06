@@ -1,12 +1,12 @@
 [
   {
-    "id": 2,
+    "id": 4,
     "icone": "👋",
     "titulo": "Espero que goste",
     "texto": "Toque para trocar de linha e desvie dos obstáculos. Boa sorte!"
   },
   {
-    "id": 1,
+    "id": 3,
     "icone": "🎉",
     "titulo": "Bem-vindo ao Bloopy!",
     "texto": "Oficialmente lançado!"
