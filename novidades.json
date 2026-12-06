@@ -1,14 +1,14 @@
 [
   {
     "id": 2,
-    "icone": "🎉",
-    "titulo": "Teste de novidade",
-    "texto": "Esta mensagem veio da internet, sem atualizar o app!"
+    "icone": "👋",
+    "titulo": "Espero que goste",
+    "texto": "Toque para trocar de linha e desvie dos obstáculos. Boa sorte!"
   },
   {
     "id": 1,
-    "icone": "👋",
+    "icone": "🎉",
     "titulo": "Bem-vindo ao Bloopy!",
-    "texto": "Toque para trocar de linha e desvie dos obstáculos. Boa sorte!"
+    "texto": "Oficialmente lançado!"
   }
 ]
